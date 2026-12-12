@@ -1,5 +1,308 @@
 [
   {
+    "slug": "ionq-insider-sale-john-raymond-w-2026-12-11-21-55-03-j3vvu",
+    "title": "Special Advisor at Ionq, Inc. Sells $74,995 in Stock",
+    "dek": "John Raymond W (Special Advisor) sold 2,406 shares of Ionq, Inc., valued at approximately $74,995.",
+    "category": "insider-trading",
+    "ticker": "IONQ",
+    "companyName": "Ionq, Inc.",
+    "publishedAt": "2026-12-12T13:01:20.611Z",
+    "byline": "Max I.",
+    "body": [
+      "John Raymond W, who serves as Special Advisor at Ionq, Inc. (IONQ), sold 2,406 shares of the company's stock, according to a disclosure filed with the U.S. Securities and Exchange Commission.",
+      "The transaction was executed at a price of $31.17 per share, for a total value of approximately $74,995.",
+      "Insider transactions of this kind are publicly disclosed through Form 4 filings with the SEC, which must generally be submitted within two business days of the trade date.",
+      "Sales by insiders often reflect routine portfolio management or pre-scheduled trading plans rather than a view on the company's prospects."
+    ],
+    "sourceLabel": "OpenInsider — IONQ Form 4 disclosure data",
+    "sourceUrl": "http://openinsider.com/latest-insider-trading",
+    "tags": [
+      "IONQ",
+      "Ionq, Inc.",
+      "insider trading",
+      "Form 4"
+    ]
+  },
+  {
+    "slug": "decoy-therapeutics-inc-dcoy-8k-entry-into-a-material-definitive-agreeme-2026-12-11-1p7x9",
+    "title": "Decoy Therapeutics Inc.  (DCOY) Files 8-K Regarding Entry into a material definitive agreement",
+    "dek": "Decoy Therapeutics Inc.  (DCOY) disclosed entry into a material definitive agreement in a Form 8-K filed with the SEC on 2026-12-11.",
+    "category": "corporate-filings",
+    "companyName": "Decoy Therapeutics Inc.  (DCOY)",
+    "publishedAt": "2026-12-12T12:50:20.611Z",
+    "byline": "Max I.",
+    "body": [
+      "A Form 8-K filed by Decoy Therapeutics Inc.  (DCOY) with the SEC on 2026-12-11 discloses entry into a material definitive agreement.",
+      "Public companies are required to file a Form 8-K with the SEC within four business days of a material corporate event, covering matters ranging from leadership changes to major agreements and financial results.",
+      "Investors can review the full filing directly through the SEC's EDGAR database for additional detail beyond what is summarized here."
+    ],
+    "sourceLabel": "SEC EDGAR — Decoy Therapeutics Inc.  (DCOY) Form 8-K",
+    "sourceUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1615219&type=8-K",
+    "tags": [
+      "Decoy Therapeutics Inc.  (DCOY)",
+      "8-K",
+      "material event"
+    ]
+  },
+  {
+    "slug": "abev-insider-sale-milton-seligman-2026-12-11-21-49-21-e7z7n",
+    "title": "Ambev S.A. Insider Selling: Milton Seligman Trims Stake",
+    "dek": "Milton Seligman (Dir) sold 156,000 shares of Ambev S.A., valued at approximately $430,560.",
+    "category": "insider-trading",
+    "ticker": "ABEV",
+    "companyName": "Ambev S.A.",
+    "publishedAt": "2026-12-12T12:39:20.611Z",
+    "byline": "Max I.",
+    "body": [
+      "A Form 4 filed with the SEC shows Milton Seligman, Dir at Ambev S.A. (ABEV), sold 156,000 shares of company stock on 2026-11-18.",
+      "The transaction was executed at a price of $2.76 per share, for a total value of approximately $430,560.",
+      "Under SEC rules, corporate insiders — officers, directors, and holders of more than 10% of a company's shares — are required to report changes in their ownership within two business days of the transaction via Form 4.",
+      "Insider sales are common and can occur for reasons unrelated to a company's outlook, including scheduled trading plans, diversification, or personal financial planning."
+    ],
+    "sourceLabel": "OpenInsider — ABEV Form 4 disclosure data",
+    "sourceUrl": "http://openinsider.com/latest-insider-trading",
+    "tags": [
+      "ABEV",
+      "Ambev S.A.",
+      "insider trading",
+      "Form 4"
+    ]
+  },
+  {
+    "slug": "bj-s-wholesale-club-holdings-inc-bj-8k-entry-into-a-material-definitive-agreeme-2026-12-11-4eqig",
+    "title": "BJ's Wholesale Club Holdings, Inc.  (BJ) Discloses Entry into a material definitive agreement in New SEC Filing",
+    "dek": "BJ's Wholesale Club Holdings, Inc.  (BJ) disclosed entry into a material definitive agreement in a Form 8-K filed with the SEC on 2026-12-11.",
+    "category": "corporate-filings",
+    "companyName": "BJ's Wholesale Club Holdings, Inc.  (BJ)",
+    "publishedAt": "2026-12-12T12:28:20.611Z",
+    "byline": "Max I.",
+    "body": [
+      "A Form 8-K filed by BJ's Wholesale Club Holdings, Inc.  (BJ) with the SEC on 2026-12-11 discloses entry into a material definitive agreement.",
+      "Public companies are required to file a Form 8-K with the SEC within four business days of a material corporate event, covering matters ranging from leadership changes to major agreements and financial results.",
+      "Investors can review the full filing directly through the SEC's EDGAR database for additional detail beyond what is summarized here."
+    ],
+    "sourceLabel": "SEC EDGAR — BJ's Wholesale Club Holdings, Inc.  (BJ) Form 8-K",
+    "sourceUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1531152&type=8-K",
+    "tags": [
+      "BJ's Wholesale Club Holdings, Inc.  (BJ)",
+      "8-K",
+      "material event"
+    ]
+  },
+  {
+    "slug": "abev-insider-sale-derbli-de-carvalho-joao-coelho-rua-2026-12-11-21-43-50-yu0gw",
+    "title": "Derbli De Carvalho Joao Coelho Rua, See Remarks at Ambev S.A., Sells Shares Worth $648,480",
+    "dek": "Derbli De Carvalho Joao Coelho Rua (See Remarks) sold 231,600 shares of Ambev S.A., valued at approximately $648,480.",
+    "category": "insider-trading",
+    "ticker": "ABEV",
+    "companyName": "Ambev S.A.",
+    "publishedAt": "2026-12-12T12:17:20.611Z",
+    "byline": "Max I.",
+    "body": [
+      "Ambev S.A. (ABEV) disclosed that Derbli De Carvalho Joao Coelho Rua, who holds the position of See Remarks at the company, was involved in selling 231,600 shares, per a Form 4 filing with the SEC.",
+      "The transaction was executed at a price of $2.80 per share, for a total value of approximately $648,480.",
+      "Company insiders are required to disclose changes in their stock ownership to the SEC on Form 4, typically within two business days of the trade.",
+      "Sales by insiders often reflect routine portfolio management or pre-scheduled trading plans rather than a view on the company's prospects."
+    ],
+    "sourceLabel": "OpenInsider — ABEV Form 4 disclosure data",
+    "sourceUrl": "http://openinsider.com/latest-insider-trading",
+    "tags": [
+      "ABEV",
+      "Ambev S.A.",
+      "insider trading",
+      "Form 4"
+    ]
+  },
+  {
+    "slug": "abev-insider-sale-fernando-maffessoni-2026-12-11-21-42-39-i9ihw",
+    "title": "See Remarks at Ambev S.A. Sells $2,465 in Stock",
+    "dek": "Fernando Maffessoni (See Remarks) sold 874 shares of Ambev S.A., valued at approximately $2,465.",
+    "category": "insider-trading",
+    "ticker": "ABEV",
+    "companyName": "Ambev S.A.",
+    "publishedAt": "2026-12-12T11:55:20.611Z",
+    "byline": "Max I.",
+    "body": [
+      "Fernando Maffessoni, who serves as See Remarks at Ambev S.A. (ABEV), sold 874 shares of the company's stock, according to a disclosure filed with the U.S. Securities and Exchange Commission.",
+      "The transaction was executed at a price of $2.82 per share, for a total value of approximately $2,465.",
+      "Insider transactions of this kind are publicly disclosed through Form 4 filings with the SEC, which must generally be submitted within two business days of the trade date.",
+      "Insider sales are common and can occur for reasons unrelated to a company's outlook, including scheduled trading plans, diversification, or personal financial planning."
+    ],
+    "sourceLabel": "OpenInsider — ABEV Form 4 disclosure data",
+    "sourceUrl": "http://openinsider.com/latest-insider-trading",
+    "tags": [
+      "ABEV",
+      "Ambev S.A.",
+      "insider trading",
+      "Form 4"
+    ]
+  },
+  {
+    "slug": "pphc-insider-sale-neal-howard-strum-2026-12-11-21-23-17-jwqz7",
+    "title": "GC at Public Policy Holding Company, Inc. Sells $37,860 in Stock",
+    "dek": "Neal Howard Strum (GC) sold 3,780 shares of Public Policy Holding Company, Inc., valued at approximately $37,860.",
+    "category": "insider-trading",
+    "ticker": "PPHC",
+    "companyName": "Public Policy Holding Company, Inc.",
+    "publishedAt": "2026-12-12T11:33:20.611Z",
+    "byline": "Max I.",
+    "body": [
+      "Neal Howard Strum, who serves as GC at Public Policy Holding Company, Inc. (PPHC), sold 3,780 shares of the company's stock, according to a disclosure filed with the U.S. Securities and Exchange Commission.",
+      "The transaction was executed at a price of $10.02 per share, for a total value of approximately $37,860.",
+      "Insider transactions of this kind are publicly disclosed through Form 4 filings with the SEC, which must generally be submitted within two business days of the trade date.",
+      "Sales by insiders often reflect routine portfolio management or pre-scheduled trading plans rather than a view on the company's prospects."
+    ],
+    "sourceLabel": "OpenInsider — PPHC Form 4 disclosure data",
+    "sourceUrl": "http://openinsider.com/latest-insider-trading",
+    "tags": [
+      "PPHC",
+      "Public Policy Holding Company, Inc.",
+      "insider trading",
+      "Form 4"
+    ]
+  },
+  {
+    "slug": "pphc-insider-sale-george-stewart-hall-2026-12-11-21-21-59-b3yf3",
+    "title": "CEO at Public Policy Holding Company, Inc. Sells $184,183 in Stock",
+    "dek": "George Stewart Hall (CEO) sold 18,363 shares of Public Policy Holding Company, Inc., valued at approximately $184,183.",
+    "category": "insider-trading",
+    "ticker": "PPHC",
+    "companyName": "Public Policy Holding Company, Inc.",
+    "publishedAt": "2026-12-12T11:11:20.611Z",
+    "byline": "Max I.",
+    "body": [
+      "George Stewart Hall, who serves as CEO at Public Policy Holding Company, Inc. (PPHC), sold 18,363 shares of the company's stock, according to a disclosure filed with the U.S. Securities and Exchange Commission.",
+      "The transaction was executed at a price of $10.03 per share, for a total value of approximately $184,183.",
+      "Insider transactions of this kind are publicly disclosed through Form 4 filings with the SEC, which must generally be submitted within two business days of the trade date.",
+      "Insider sales are common and can occur for reasons unrelated to a company's outlook, including scheduled trading plans, diversification, or personal financial planning."
+    ],
+    "sourceLabel": "OpenInsider — PPHC Form 4 disclosure data",
+    "sourceUrl": "http://openinsider.com/latest-insider-trading",
+    "tags": [
+      "PPHC",
+      "Public Policy Holding Company, Inc.",
+      "insider trading",
+      "Form 4"
+    ]
+  },
+  {
+    "slug": "quicklogic-corp-quik-8k-entry-into-a-material-definitive-agreeme-2026-12-11-5ts37",
+    "title": "QUICKLOGIC Corp  (QUIK) Discloses Entry into a material definitive agreement in New SEC Filing",
+    "dek": "QUICKLOGIC Corp  (QUIK) disclosed entry into a material definitive agreement in a Form 8-K filed with the SEC on 2026-12-11.",
+    "category": "corporate-filings",
+    "companyName": "QUICKLOGIC Corp  (QUIK)",
+    "publishedAt": "2026-12-12T11:00:20.611Z",
+    "byline": "Max I.",
+    "body": [
+      "QUICKLOGIC Corp  (QUIK) filed a Form 8-K with the U.S. Securities and Exchange Commission disclosing entry into a material definitive agreement, according to the filing dated 2026-12-11.",
+      "The 8-K is the form the SEC requires public companies to use to announce major events that shareholders should know about on a current basis, rather than waiting for the next quarterly or annual report.",
+      "The filing is publicly available through the SEC's EDGAR system, which maintains disclosure records for all reporting companies."
+    ],
+    "sourceLabel": "SEC EDGAR — QUICKLOGIC Corp  (QUIK) Form 8-K",
+    "sourceUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=882508&type=8-K",
+    "tags": [
+      "QUICKLOGIC Corp  (QUIK)",
+      "8-K",
+      "material event"
+    ]
+  },
+  {
+    "slug": "pays-insider-sale-matthew-baker-turner-2026-12-11-21-14-22-pmvwo",
+    "title": "Pres PATIENT AFFORDABILITY at Paysign, Inc. Sells $81,828 in Stock",
+    "dek": "Matthew Baker Turner (Pres PATIENT AFFORDABILITY) sold 5,929 shares of Paysign, Inc., valued at approximately $81,828.",
+    "category": "insider-trading",
+    "ticker": "PAYS",
+    "companyName": "Paysign, Inc.",
+    "publishedAt": "2026-12-12T10:49:20.611Z",
+    "byline": "Max I.",
+    "body": [
+      "Matthew Baker Turner, who serves as Pres PATIENT AFFORDABILITY at Paysign, Inc. (PAYS), sold 5,929 shares of the company's stock, according to a disclosure filed with the U.S. Securities and Exchange Commission.",
+      "The transaction was executed at a price of $13.80 per share, for a total value of approximately $81,828.",
+      "Insider transactions of this kind are publicly disclosed through Form 4 filings with the SEC, which must generally be submitted within two business days of the trade date.",
+      "Sales by insiders often reflect routine portfolio management or pre-scheduled trading plans rather than a view on the company's prospects."
+    ],
+    "sourceLabel": "OpenInsider — PAYS Form 4 disclosure data",
+    "sourceUrl": "http://openinsider.com/latest-insider-trading",
+    "tags": [
+      "PAYS",
+      "Paysign, Inc.",
+      "insider trading",
+      "Form 4"
+    ]
+  },
+  {
+    "slug": "gild-insider-sale-cain-wettan-keeley-m-2026-12-11-21-01-28-2m7jk",
+    "title": "EVP GC, Legal, Comp at Gilead Sciences, Inc. Sells $51,249 in Stock",
+    "dek": "Cain Wettan Keeley M (EVP GC, Legal, Comp) sold 303 shares of Gilead Sciences, Inc., valued at approximately $51,249.",
+    "category": "insider-trading",
+    "ticker": "GILD",
+    "companyName": "Gilead Sciences, Inc.",
+    "publishedAt": "2026-12-12T10:27:20.611Z",
+    "byline": "Max I.",
+    "body": [
+      "Cain Wettan Keeley M, who serves as EVP GC, Legal, Comp at Gilead Sciences, Inc. (GILD), sold 303 shares of the company's stock, according to a disclosure filed with the U.S. Securities and Exchange Commission.",
+      "The transaction was executed at a price of $169.14 per share, for a total value of approximately $51,249.",
+      "Insider transactions of this kind are publicly disclosed through Form 4 filings with the SEC, which must generally be submitted within two business days of the trade date.",
+      "Sales by insiders often reflect routine portfolio management or pre-scheduled trading plans rather than a view on the company's prospects."
+    ],
+    "sourceLabel": "OpenInsider — GILD Form 4 disclosure data",
+    "sourceUrl": "http://openinsider.com/latest-insider-trading",
+    "tags": [
+      "GILD",
+      "Gilead Sciences, Inc.",
+      "insider trading",
+      "Form 4"
+    ]
+  },
+  {
+    "slug": "api-insider-buy-bin-zhao-2026-12-11-21-00-11-d65rj",
+    "title": "Agora, Inc. Insider Buying: Bin Zhao Adds Stake",
+    "dek": "Bin Zhao (CEO) purchased 60,080 shares of Agora, Inc., valued at approximately $205,576.",
+    "category": "insider-trading",
+    "ticker": "API",
+    "companyName": "Agora, Inc.",
+    "publishedAt": "2026-12-12T10:05:20.611Z",
+    "byline": "Max I.",
+    "body": [
+      "A Form 4 filed with the SEC shows Bin Zhao, CEO at Agora, Inc. (API), purchased 60,080 shares of company stock on 2026-12-10.",
+      "The transaction was executed at a price of $3.42 per share, for a total value of approximately $205,576.",
+      "Under SEC rules, corporate insiders — officers, directors, and holders of more than 10% of a company's shares — are required to report changes in their ownership within two business days of the transaction via Form 4.",
+      "Purchases by company insiders are one of several signals investors monitor, alongside earnings results and broader sector trends."
+    ],
+    "sourceLabel": "OpenInsider — API Form 4 disclosure data",
+    "sourceUrl": "http://openinsider.com/latest-insider-trading",
+    "tags": [
+      "API",
+      "Agora, Inc.",
+      "insider trading",
+      "Form 4"
+    ]
+  },
+  {
+    "slug": "stub-insider-sale-mark-streams-2026-12-11-20-54-57-3y9cq",
+    "title": "Stubhub Holdings, Inc. Insider Selling: Mark Streams Trims Stake",
+    "dek": "Mark Streams (See Remarks) sold 127,026 shares of Stubhub Holdings, Inc., valued at approximately $642,171.",
+    "category": "insider-trading",
+    "ticker": "STUB",
+    "companyName": "Stubhub Holdings, Inc.",
+    "publishedAt": "2026-12-12T09:43:20.611Z",
+    "byline": "Max I.",
+    "body": [
+      "A Form 4 filed with the SEC shows Mark Streams, See Remarks at Stubhub Holdings, Inc. (STUB), sold 127,026 shares of company stock on 2026-12-09.",
+      "The transaction was executed at a price of $5.06 per share, for a total value of approximately $642,171.",
+      "Under SEC rules, corporate insiders — officers, directors, and holders of more than 10% of a company's shares — are required to report changes in their ownership within two business days of the transaction via Form 4.",
+      "Insider sales are common and can occur for reasons unrelated to a company's outlook, including scheduled trading plans, diversification, or personal financial planning."
+    ],
+    "sourceLabel": "OpenInsider — STUB Form 4 disclosure data",
+    "sourceUrl": "http://openinsider.com/latest-insider-trading",
+    "tags": [
+      "STUB",
+      "Stubhub Holdings, Inc.",
+      "insider trading",
+      "Form 4"
+    ]
+  },
+  {
     "slug": "agmb-insider-buy-david-epstein-r-2026-12-11-07-50-39-9dlq3",
     "title": "Agomab Therapeutics Nv Insider Buying: David Epstein R Adds Stake",
     "dek": "David Epstein R (Dir) purchased 10,000 shares of Agomab Therapeutics Nv, valued at approximately $52,645.",
