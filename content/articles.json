@@ -1,5 +1,302 @@
 [
   {
+    "slug": "mtdr-insider-buy-joseph-wm-foran-2026-12-14-07-45-38-dlem0",
+    "title": "COB, CEO at Matador Resources Co Buys $641,640 in Stock",
+    "dek": "Joseph Wm Foran (COB, CEO) purchased 14,500 shares of Matador Resources Co, valued at approximately $641,640.",
+    "category": "insider-trading",
+    "ticker": "MTDR",
+    "companyName": "Matador Resources Co",
+    "publishedAt": "2026-12-14T13:00:31.027Z",
+    "byline": "Max I.",
+    "body": [
+      "Joseph Wm Foran, who serves as COB, CEO at Matador Resources Co (MTDR), purchased 14,500 shares of the company's stock, according to a disclosure filed with the U.S. Securities and Exchange Commission.",
+      "The transaction was executed at a price of $44.25 per share, for a total value of approximately $641,640.",
+      "Insider transactions of this kind are publicly disclosed through Form 4 filings with the SEC, which must generally be submitted within two business days of the trade date.",
+      "Insider buying is sometimes viewed by investors as a signal of confidence in a company's prospects, though a single transaction does not necessarily indicate a broader trend."
+    ],
+    "sourceLabel": "OpenInsider — MTDR Form 4 disclosure data",
+    "sourceUrl": "http://openinsider.com/latest-insider-trading",
+    "tags": [
+      "MTDR",
+      "Matador Resources Co",
+      "insider trading",
+      "Form 4"
+    ]
+  },
+  {
+    "slug": "opal-insider-buy-mark-comora-s-2026-12-14-07-22-06-sdcxi",
+    "title": "Dir, 10% at Opal Fuels Inc. Buys $15,900 in Stock",
+    "dek": "Mark Comora S (Dir, 10%) purchased 15,000 shares of Opal Fuels Inc., valued at approximately $15,900.",
+    "category": "insider-trading",
+    "ticker": "OPAL",
+    "companyName": "Opal Fuels Inc.",
+    "publishedAt": "2026-12-14T12:38:31.027Z",
+    "byline": "Max I.",
+    "body": [
+      "Mark Comora S, who serves as Dir, 10% at Opal Fuels Inc. (OPAL), purchased 15,000 shares of the company's stock, according to a disclosure filed with the U.S. Securities and Exchange Commission.",
+      "The transaction was executed at a price of $1.06 per share, for a total value of approximately $15,900.",
+      "Insider transactions of this kind are publicly disclosed through Form 4 filings with the SEC, which must generally be submitted within two business days of the trade date.",
+      "Purchases by company insiders are one of several signals investors monitor, alongside earnings results and broader sector trends."
+    ],
+    "sourceLabel": "OpenInsider — OPAL Form 4 disclosure data",
+    "sourceUrl": "http://openinsider.com/latest-insider-trading",
+    "tags": [
+      "OPAL",
+      "Opal Fuels Inc.",
+      "insider trading",
+      "Form 4"
+    ]
+  },
+  {
+    "slug": "opal-insider-buy-adam-comora-2026-12-14-07-21-09-q9mdv",
+    "title": "Adam Comora, Co-CEO at Opal Fuels Inc., Buys Shares Worth $12,177",
+    "dek": "Adam Comora (Co-CEO) purchased 12,300 shares of Opal Fuels Inc., valued at approximately $12,177.",
+    "category": "insider-trading",
+    "ticker": "OPAL",
+    "companyName": "Opal Fuels Inc.",
+    "publishedAt": "2026-12-14T12:16:31.027Z",
+    "byline": "Max I.",
+    "body": [
+      "Opal Fuels Inc. (OPAL) disclosed that Adam Comora, who holds the position of Co-CEO at the company, was involved in buying 12,300 shares, per a Form 4 filing with the SEC.",
+      "The transaction was executed at a price of $0.99 per share, for a total value of approximately $12,177.",
+      "Company insiders are required to disclose changes in their stock ownership to the SEC on Form 4, typically within two business days of the trade.",
+      "Insider buying is sometimes viewed by investors as a signal of confidence in a company's prospects, though a single transaction does not necessarily indicate a broader trend."
+    ],
+    "sourceLabel": "OpenInsider — OPAL Form 4 disclosure data",
+    "sourceUrl": "http://openinsider.com/latest-insider-trading",
+    "tags": [
+      "OPAL",
+      "Opal Fuels Inc.",
+      "insider trading",
+      "Form 4"
+    ]
+  },
+  {
+    "slug": "silc-insider-sale-avinoam-eizenman-2026-12-14-07-15-16-w7zih",
+    "title": "Silicom Ltd. Insider Selling: Avinoam Eizenman Trims Stake",
+    "dek": "Avinoam Eizenman (Dir) sold 25,265 shares of Silicom Ltd., valued at approximately $1.17 million.",
+    "category": "insider-trading",
+    "ticker": "SILC",
+    "companyName": "Silicom Ltd.",
+    "publishedAt": "2026-12-14T11:54:31.027Z",
+    "byline": "Max I.",
+    "body": [
+      "A Form 4 filed with the SEC shows Avinoam Eizenman, Dir at Silicom Ltd. (SILC), sold 25,265 shares of company stock on 2026-12-10.",
+      "The transaction was executed at a price of $46.41 per share, for a total value of approximately $1.17 million.",
+      "Under SEC rules, corporate insiders — officers, directors, and holders of more than 10% of a company's shares — are required to report changes in their ownership within two business days of the transaction via Form 4.",
+      "Sales by insiders often reflect routine portfolio management or pre-scheduled trading plans rather than a view on the company's prospects."
+    ],
+    "sourceLabel": "OpenInsider — SILC Form 4 disclosure data",
+    "sourceUrl": "http://openinsider.com/latest-insider-trading",
+    "tags": [
+      "SILC",
+      "Silicom Ltd.",
+      "insider trading",
+      "Form 4"
+    ]
+  },
+  {
+    "slug": "agmb-insider-buy-david-epstein-r-2026-12-14-06-56-49-tggzt",
+    "title": "David Epstein R, Dir at Agomab Therapeutics Nv, Buys Shares Worth $3,322",
+    "dek": "David Epstein R (Dir) purchased 670 shares of Agomab Therapeutics Nv, valued at approximately $3,322.",
+    "category": "insider-trading",
+    "ticker": "AGMB",
+    "companyName": "Agomab Therapeutics Nv",
+    "publishedAt": "2026-12-14T11:32:31.027Z",
+    "byline": "Max I.",
+    "body": [
+      "Agomab Therapeutics Nv (AGMB) disclosed that David Epstein R, who holds the position of Dir at the company, was involved in buying 670 shares, per a Form 4 filing with the SEC.",
+      "The transaction was executed at a price of $4.96 per share, for a total value of approximately $3,322.",
+      "Company insiders are required to disclose changes in their stock ownership to the SEC on Form 4, typically within two business days of the trade.",
+      "Purchases by company insiders are one of several signals investors monitor, alongside earnings results and broader sector trends."
+    ],
+    "sourceLabel": "OpenInsider — AGMB Form 4 disclosure data",
+    "sourceUrl": "http://openinsider.com/latest-insider-trading",
+    "tags": [
+      "AGMB",
+      "Agomab Therapeutics Nv",
+      "insider trading",
+      "Form 4"
+    ]
+  },
+  {
+    "slug": "ecx-insider-buy-ziyu-shen-2026-12-14-06-42-14-6us15",
+    "title": "CEO at Ecarx Holdings Inc. Buys $948,561 in Stock",
+    "dek": "Ziyu Shen (CEO) purchased 1,019,300 shares of Ecarx Holdings Inc., valued at approximately $948,561.",
+    "category": "insider-trading",
+    "ticker": "ECX",
+    "companyName": "Ecarx Holdings Inc.",
+    "publishedAt": "2026-12-14T11:10:31.027Z",
+    "byline": "Max I.",
+    "body": [
+      "Ziyu Shen, who serves as CEO at Ecarx Holdings Inc. (ECX), purchased 1,019,300 shares of the company's stock, according to a disclosure filed with the U.S. Securities and Exchange Commission.",
+      "The transaction was executed at a price of $0.93 per share, for a total value of approximately $948,561.",
+      "Insider transactions of this kind are publicly disclosed through Form 4 filings with the SEC, which must generally be submitted within two business days of the trade date.",
+      "Insider buying is sometimes viewed by investors as a signal of confidence in a company's prospects, though a single transaction does not necessarily indicate a broader trend."
+    ],
+    "sourceLabel": "OpenInsider — ECX Form 4 disclosure data",
+    "sourceUrl": "http://openinsider.com/latest-insider-trading",
+    "tags": [
+      "ECX",
+      "Ecarx Holdings Inc.",
+      "insider trading",
+      "Form 4"
+    ]
+  },
+  {
+    "slug": "bzun-insider-buy-wenbin-qiu-2026-12-14-06-10-29-gi4am",
+    "title": "Baozun Inc. Insider Buying: Wenbin Qiu Adds Stake",
+    "dek": "Wenbin Qiu (CEO) purchased 12,350 shares of Baozun Inc., valued at approximately $39,650.",
+    "category": "insider-trading",
+    "ticker": "BZUN",
+    "companyName": "Baozun Inc.",
+    "publishedAt": "2026-12-14T10:48:31.027Z",
+    "byline": "Max I.",
+    "body": [
+      "A Form 4 filed with the SEC shows Wenbin Qiu, CEO at Baozun Inc. (BZUN), purchased 12,350 shares of company stock on 2026-12-10.",
+      "The transaction was executed at a price of $3.21 per share, for a total value of approximately $39,650.",
+      "Under SEC rules, corporate insiders — officers, directors, and holders of more than 10% of a company's shares — are required to report changes in their ownership within two business days of the transaction via Form 4.",
+      "Insider buying is sometimes viewed by investors as a signal of confidence in a company's prospects, though a single transaction does not necessarily indicate a broader trend."
+    ],
+    "sourceLabel": "OpenInsider — BZUN Form 4 disclosure data",
+    "sourceUrl": "http://openinsider.com/latest-insider-trading",
+    "tags": [
+      "BZUN",
+      "Baozun Inc.",
+      "insider trading",
+      "Form 4"
+    ]
+  },
+  {
+    "slug": "umh-properties-inc-umh-umh-pd-8k-entry-into-a-material-definitive-agreeme-2026-12-10-gvzlp",
+    "title": "UMH PROPERTIES, INC.  (UMH, UMH-PD) Files 8-K Regarding Entry into a material definitive agreement",
+    "dek": "UMH PROPERTIES, INC.  (UMH, UMH-PD) disclosed entry into a material definitive agreement in a Form 8-K filed with the SEC on 2026-12-10.",
+    "category": "corporate-filings",
+    "companyName": "UMH PROPERTIES, INC.  (UMH, UMH-PD)",
+    "publishedAt": "2026-12-14T10:37:31.027Z",
+    "byline": "Max I.",
+    "body": [
+      "UMH PROPERTIES, INC.  (UMH, UMH-PD) filed a Form 8-K with the U.S. Securities and Exchange Commission disclosing entry into a material definitive agreement, according to the filing dated 2026-12-10.",
+      "The 8-K is the form the SEC requires public companies to use to announce major events that shareholders should know about on a current basis, rather than waiting for the next quarterly or annual report.",
+      "The filing is publicly available through the SEC's EDGAR system, which maintains disclosure records for all reporting companies."
+    ],
+    "sourceLabel": "SEC EDGAR — UMH PROPERTIES, INC.  (UMH, UMH-PD) Form 8-K",
+    "sourceUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=752642&type=8-K",
+    "tags": [
+      "UMH PROPERTIES, INC.  (UMH, UMH-PD)",
+      "8-K",
+      "material event"
+    ]
+  },
+  {
+    "slug": "nthi-insider-buy-amir-heshmatpour-f-2026-12-14-06-05-05-f4jve",
+    "title": "Amir Heshmatpour F, CEO, Pres, 10% at Neonc Technologies Holdings, Inc., Buys Shares Worth $22,430",
+    "dek": "Amir Heshmatpour F (CEO, Pres, 10%) purchased 22,430 shares of Neonc Technologies Holdings, Inc., valued at approximately $22,430.",
+    "category": "insider-trading",
+    "ticker": "NTHI",
+    "companyName": "Neonc Technologies Holdings, Inc.",
+    "publishedAt": "2026-12-14T10:26:31.027Z",
+    "byline": "Max I.",
+    "body": [
+      "Neonc Technologies Holdings, Inc. (NTHI) disclosed that Amir Heshmatpour F, who holds the position of CEO, Pres, 10% at the company, was involved in buying 22,430 shares, per a Form 4 filing with the SEC.",
+      "The transaction was executed at a price of $1.00 per share, for a total value of approximately $22,430.",
+      "Company insiders are required to disclose changes in their stock ownership to the SEC on Form 4, typically within two business days of the trade.",
+      "Purchases by company insiders are one of several signals investors monitor, alongside earnings results and broader sector trends."
+    ],
+    "sourceLabel": "OpenInsider — NTHI Form 4 disclosure data",
+    "sourceUrl": "http://openinsider.com/latest-insider-trading",
+    "tags": [
+      "NTHI",
+      "Neonc Technologies Holdings, Inc.",
+      "insider trading",
+      "Form 4"
+    ]
+  },
+  {
+    "slug": "scilex-holding-co-sclx-sclxw-8k-entry-into-a-material-definitive-agreeme-2026-12-11-kdl43",
+    "title": "Scilex Holding Co  (SCLX, SCLXW) Discloses Entry into a material definitive agreement in New SEC Filing",
+    "dek": "Scilex Holding Co  (SCLX, SCLXW) disclosed entry into a material definitive agreement in a Form 8-K filed with the SEC on 2026-12-11.",
+    "category": "corporate-filings",
+    "companyName": "Scilex Holding Co  (SCLX, SCLXW)",
+    "publishedAt": "2026-12-14T10:15:31.027Z",
+    "byline": "Max I.",
+    "body": [
+      "A Form 8-K filed by Scilex Holding Co  (SCLX, SCLXW) with the SEC on 2026-12-11 discloses entry into a material definitive agreement.",
+      "Public companies are required to file a Form 8-K with the SEC within four business days of a material corporate event, covering matters ranging from leadership changes to major agreements and financial results.",
+      "Investors can review the full filing directly through the SEC's EDGAR database for additional detail beyond what is summarized here."
+    ],
+    "sourceLabel": "SEC EDGAR — Scilex Holding Co  (SCLX, SCLXW) Form 8-K",
+    "sourceUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1820190&type=8-K",
+    "tags": [
+      "Scilex Holding Co  (SCLX, SCLXW)",
+      "8-K",
+      "material event"
+    ]
+  },
+  {
+    "slug": "arrowhead-pharmaceuticals-inc-arwr-8k-entry-into-a-material-definitive-agreeme-2026-12-14-iqfz9",
+    "title": "SEC Filing: ARROWHEAD PHARMACEUTICALS, INC.  (ARWR) Reports Entry into a material definitive agreement",
+    "dek": "ARROWHEAD PHARMACEUTICALS, INC.  (ARWR) disclosed entry into a material definitive agreement in a Form 8-K filed with the SEC on 2026-12-14.",
+    "category": "corporate-filings",
+    "companyName": "ARROWHEAD PHARMACEUTICALS, INC.  (ARWR)",
+    "publishedAt": "2026-12-14T09:53:31.027Z",
+    "byline": "Max I.",
+    "body": [
+      "A Form 8-K filed by ARROWHEAD PHARMACEUTICALS, INC.  (ARWR) with the SEC on 2026-12-14 discloses entry into a material definitive agreement.",
+      "Public companies are required to file a Form 8-K with the SEC within four business days of a material corporate event, covering matters ranging from leadership changes to major agreements and financial results.",
+      "Investors can review the full filing directly through the SEC's EDGAR database for additional detail beyond what is summarized here."
+    ],
+    "sourceLabel": "SEC EDGAR — ARROWHEAD PHARMACEUTICALS, INC.  (ARWR) Form 8-K",
+    "sourceUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=879407&type=8-K",
+    "tags": [
+      "ARROWHEAD PHARMACEUTICALS, INC.  (ARWR)",
+      "8-K",
+      "material event"
+    ]
+  },
+  {
+    "slug": "ab-commercial-real-estate-private-debt-fund-llc-8k-entry-into-a-material-definitive-agreeme-2026-12-10-6ytw4",
+    "title": "SEC Filing: AB Commercial Real Estate Private Debt Fund, LLC Reports Entry into a material definitive agreement",
+    "dek": "AB Commercial Real Estate Private Debt Fund, LLC disclosed entry into a material definitive agreement in a Form 8-K filed with the SEC on 2026-12-10.",
+    "category": "corporate-filings",
+    "companyName": "AB Commercial Real Estate Private Debt Fund, LLC",
+    "publishedAt": "2026-12-14T09:31:31.027Z",
+    "byline": "Max I.",
+    "body": [
+      "AB Commercial Real Estate Private Debt Fund, LLC filed a Form 8-K with the U.S. Securities and Exchange Commission disclosing entry into a material definitive agreement, according to the filing dated 2026-12-10.",
+      "The 8-K is the form the SEC requires public companies to use to announce major events that shareholders should know about on a current basis, rather than waiting for the next quarterly or annual report.",
+      "The filing is publicly available through the SEC's EDGAR system, which maintains disclosure records for all reporting companies."
+    ],
+    "sourceLabel": "SEC EDGAR — AB Commercial Real Estate Private Debt Fund, LLC Form 8-K",
+    "sourceUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1876255&type=8-K",
+    "tags": [
+      "AB Commercial Real Estate Private Debt Fund, LLC",
+      "8-K",
+      "material event"
+    ]
+  },
+  {
+    "slug": "zerostack-corp-zstk-8k-the-completion-of-an-acquisition-or-disp-2026-12-10-ez0oo",
+    "title": "SEC Filing: ZeroStack Corp.  (ZSTK) Reports The completion of an acquisition or disposition of assets",
+    "dek": "ZeroStack Corp.  (ZSTK) disclosed the completion of an acquisition or disposition of assets in a Form 8-K filed with the SEC on 2026-12-10.",
+    "category": "corporate-filings",
+    "companyName": "ZeroStack Corp.  (ZSTK)",
+    "publishedAt": "2026-12-14T09:09:31.027Z",
+    "byline": "Max I.",
+    "body": [
+      "A Form 8-K filed by ZeroStack Corp.  (ZSTK) with the SEC on 2026-12-10 discloses the completion of an acquisition or disposition of assets.",
+      "Public companies are required to file a Form 8-K with the SEC within four business days of a material corporate event, covering matters ranging from leadership changes to major agreements and financial results.",
+      "Investors can review the full filing directly through the SEC's EDGAR database for additional detail beyond what is summarized here."
+    ],
+    "sourceLabel": "SEC EDGAR — ZeroStack Corp.  (ZSTK) Form 8-K",
+    "sourceUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1790169&type=8-K",
+    "tags": [
+      "ZeroStack Corp.  (ZSTK)",
+      "8-K",
+      "material event"
+    ]
+  },
+  {
     "slug": "htfl-insider-sale-john-c-m-farquhar-2026-12-11-20-44-11-40w7z",
     "title": "Heartflow, Inc. Insider Selling: John C.M. Farquhar Trims Stake",
     "dek": "John C.M. Farquhar (CEO) sold 30,342 shares of Heartflow, Inc., valued at approximately $1.33 million.",
