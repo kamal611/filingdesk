@@ -1,5 +1,299 @@
 [
   {
+    "slug": "owls-insider-buy-chun-kai-wang-2026-12-29-06-35-59-hin3j",
+    "title": "CEO at Obook Holdings Inc. Buys $1,483 in Stock",
+    "dek": "Chun Kai Wang (CEO) purchased 3,101 shares of Obook Holdings Inc., valued at approximately $1,483.",
+    "category": "insider-trading",
+    "ticker": "OWLS",
+    "companyName": "Obook Holdings Inc.",
+    "publishedAt": "2026-12-29T13:00:37.625Z",
+    "byline": "Max I.",
+    "body": [
+      "Chun Kai Wang, who serves as CEO at Obook Holdings Inc. (OWLS), purchased 3,101 shares of the company's stock, according to a disclosure filed with the U.S. Securities and Exchange Commission.",
+      "The transaction was executed at a price of $0.48 per share, for a total value of approximately $1,483.",
+      "Insider transactions of this kind are publicly disclosed through Form 4 filings with the SEC, which must generally be submitted within two business days of the trade date.",
+      "Purchases by company insiders are one of several signals investors monitor, alongside earnings results and broader sector trends."
+    ],
+    "sourceLabel": "OpenInsider — OWLS Form 4 disclosure data",
+    "sourceUrl": "http://openinsider.com/latest-insider-trading",
+    "tags": [
+      "OWLS",
+      "Obook Holdings Inc.",
+      "insider trading",
+      "Form 4"
+    ]
+  },
+  {
+    "slug": "cid-holdco-inc-daic-daicw-8k-an-executive-or-director-departure-2026-12-28-dz3j8",
+    "title": "SEC Filing: CID Holdco, Inc.  (DAIC, DAICW) Reports An executive or director departure",
+    "dek": "CID Holdco, Inc.  (DAIC, DAICW) disclosed an executive or director departure in a Form 8-K filed with the SEC on 2026-12-28.",
+    "category": "corporate-filings",
+    "companyName": "CID Holdco, Inc.  (DAIC, DAICW)",
+    "publishedAt": "2026-12-29T12:49:37.625Z",
+    "byline": "Max I.",
+    "body": [
+      "CID Holdco, Inc.  (DAIC, DAICW) filed a Form 8-K with the U.S. Securities and Exchange Commission disclosing an executive or director departure, according to the filing dated 2026-12-28.",
+      "The 8-K is the form the SEC requires public companies to use to announce major events that shareholders should know about on a current basis, rather than waiting for the next quarterly or annual report.",
+      "The filing is publicly available through the SEC's EDGAR system, which maintains disclosure records for all reporting companies."
+    ],
+    "sourceLabel": "SEC EDGAR — CID Holdco, Inc.  (DAIC, DAICW) Form 8-K",
+    "sourceUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2033770&type=8-K",
+    "tags": [
+      "CID Holdco, Inc.  (DAIC, DAICW)",
+      "8-K",
+      "material event"
+    ]
+  },
+  {
+    "slug": "baba-insider-sale-fan-fj-jiang-2026-12-29-06-11-32-1p2tj",
+    "title": "Fan (Fj) Jiang, CEO of Business Group at Alibaba Group Holding Ltd, Sells Shares Worth $141,901",
+    "dek": "Fan (Fj) Jiang (CEO of Business Group) sold 13,579 shares of Alibaba Group Holding Ltd, valued at approximately $141,901.",
+    "category": "insider-trading",
+    "ticker": "BABA",
+    "companyName": "Alibaba Group Holding Ltd",
+    "publishedAt": "2026-12-29T12:38:37.625Z",
+    "byline": "Max I.",
+    "body": [
+      "Alibaba Group Holding Ltd (BABA) disclosed that Fan (Fj) Jiang, who holds the position of CEO of Business Group at the company, was involved in selling 13,579 shares, per a Form 4 filing with the SEC.",
+      "The transaction was executed at a price of $10.45 per share, for a total value of approximately $141,901.",
+      "Company insiders are required to disclose changes in their stock ownership to the SEC on Form 4, typically within two business days of the trade.",
+      "Sales by insiders often reflect routine portfolio management or pre-scheduled trading plans rather than a view on the company's prospects."
+    ],
+    "sourceLabel": "OpenInsider — BABA Form 4 disclosure data",
+    "sourceUrl": "http://openinsider.com/latest-insider-trading",
+    "tags": [
+      "BABA",
+      "Alibaba Group Holding Ltd",
+      "insider trading",
+      "Form 4"
+    ]
+  },
+  {
+    "slug": "first-trust-enhanced-equity-income-fund-ffa-8k-an-executive-or-director-departure-2026-12-28-5nuhc",
+    "title": "FIRST TRUST ENHANCED EQUITY INCOME FUND  (FFA) Files 8-K Regarding An executive or director departure",
+    "dek": "FIRST TRUST ENHANCED EQUITY INCOME FUND  (FFA) disclosed an executive or director departure in a Form 8-K filed with the SEC on 2026-12-28.",
+    "category": "corporate-filings",
+    "companyName": "FIRST TRUST ENHANCED EQUITY INCOME FUND  (FFA)",
+    "publishedAt": "2026-12-29T12:27:37.625Z",
+    "byline": "Max I.",
+    "body": [
+      "FIRST TRUST ENHANCED EQUITY INCOME FUND  (FFA) filed a Form 8-K with the U.S. Securities and Exchange Commission disclosing an executive or director departure, according to the filing dated 2026-12-28.",
+      "The 8-K is the form the SEC requires public companies to use to announce major events that shareholders should know about on a current basis, rather than waiting for the next quarterly or annual report.",
+      "The filing is publicly available through the SEC's EDGAR system, which maintains disclosure records for all reporting companies."
+    ],
+    "sourceLabel": "SEC EDGAR — FIRST TRUST ENHANCED EQUITY INCOME FUND  (FFA) Form 8-K",
+    "sourceUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1291334&type=8-K",
+    "tags": [
+      "FIRST TRUST ENHANCED EQUITY INCOME FUND  (FFA)",
+      "8-K",
+      "material event"
+    ]
+  },
+  {
+    "slug": "baba-insider-sale-hong-xu-2026-12-29-06-11-17-4ve3v",
+    "title": "CFO at Alibaba Group Holding Ltd Sells $136,331 in Stock",
+    "dek": "Hong Xu (CFO) sold 13,046 shares of Alibaba Group Holding Ltd, valued at approximately $136,331.",
+    "category": "insider-trading",
+    "ticker": "BABA",
+    "companyName": "Alibaba Group Holding Ltd",
+    "publishedAt": "2026-12-29T12:16:37.625Z",
+    "byline": "Max I.",
+    "body": [
+      "Hong Xu, who serves as CFO at Alibaba Group Holding Ltd (BABA), sold 13,046 shares of the company's stock, according to a disclosure filed with the U.S. Securities and Exchange Commission.",
+      "The transaction was executed at a price of $10.45 per share, for a total value of approximately $136,331.",
+      "Insider transactions of this kind are publicly disclosed through Form 4 filings with the SEC, which must generally be submitted within two business days of the trade date.",
+      "Insider sales are common and can occur for reasons unrelated to a company's outlook, including scheduled trading plans, diversification, or personal financial planning."
+    ],
+    "sourceLabel": "OpenInsider — BABA Form 4 disclosure data",
+    "sourceUrl": "http://openinsider.com/latest-insider-trading",
+    "tags": [
+      "BABA",
+      "Alibaba Group Holding Ltd",
+      "insider trading",
+      "Form 4"
+    ]
+  },
+  {
+    "slug": "first-trust-high-yield-opportunities-2027-term-fund-fthy-8k-an-executive-or-director-departure-2026-12-28-u6w1g",
+    "title": "FIRST TRUST HIGH YIELD OPPORTUNITIES 2027 TERM FUND  (FTHY) Discloses An executive or director departure in New SEC Filing",
+    "dek": "FIRST TRUST HIGH YIELD OPPORTUNITIES 2027 TERM FUND  (FTHY) disclosed an executive or director departure in a Form 8-K filed with the SEC on 2026-12-28.",
+    "category": "corporate-filings",
+    "companyName": "FIRST TRUST HIGH YIELD OPPORTUNITIES 2027 TERM FUND  (FTHY)",
+    "publishedAt": "2026-12-29T12:05:37.625Z",
+    "byline": "Max I.",
+    "body": [
+      "A Form 8-K filed by FIRST TRUST HIGH YIELD OPPORTUNITIES 2027 TERM FUND  (FTHY) with the SEC on 2026-12-28 discloses an executive or director departure.",
+      "Public companies are required to file a Form 8-K with the SEC within four business days of a material corporate event, covering matters ranging from leadership changes to major agreements and financial results.",
+      "Investors can review the full filing directly through the SEC's EDGAR database for additional detail beyond what is summarized here."
+    ],
+    "sourceLabel": "SEC EDGAR — FIRST TRUST HIGH YIELD OPPORTUNITIES 2027 TERM FUND  (FTHY) Form 8-K",
+    "sourceUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1810523&type=8-K",
+    "tags": [
+      "FIRST TRUST HIGH YIELD OPPORTUNITIES 2027 TERM FUND  (FTHY)",
+      "8-K",
+      "material event"
+    ]
+  },
+  {
+    "slug": "baba-insider-sale-fang-jiang-2026-12-29-06-09-11-x6965",
+    "title": "Fang Jiang, Chief People Officer at Alibaba Group Holding Ltd, Sells Shares Worth $51,090",
+    "dek": "Fang Jiang (Chief People Officer) sold 4,889 shares of Alibaba Group Holding Ltd, valued at approximately $51,090.",
+    "category": "insider-trading",
+    "ticker": "BABA",
+    "companyName": "Alibaba Group Holding Ltd",
+    "publishedAt": "2026-12-29T11:54:37.625Z",
+    "byline": "Max I.",
+    "body": [
+      "Alibaba Group Holding Ltd (BABA) disclosed that Fang Jiang, who holds the position of Chief People Officer at the company, was involved in selling 4,889 shares, per a Form 4 filing with the SEC.",
+      "The transaction was executed at a price of $10.45 per share, for a total value of approximately $51,090.",
+      "Company insiders are required to disclose changes in their stock ownership to the SEC on Form 4, typically within two business days of the trade.",
+      "Sales by insiders often reflect routine portfolio management or pre-scheduled trading plans rather than a view on the company's prospects."
+    ],
+    "sourceLabel": "OpenInsider — BABA Form 4 disclosure data",
+    "sourceUrl": "http://openinsider.com/latest-insider-trading",
+    "tags": [
+      "BABA",
+      "Alibaba Group Holding Ltd",
+      "insider trading",
+      "Form 4"
+    ]
+  },
+  {
+    "slug": "first-trust-mortgage-income-fund-fmy-8k-an-executive-or-director-departure-2026-12-28-69dxf",
+    "title": "FIRST TRUST MORTGAGE INCOME FUND  (FMY) Files 8-K Regarding An executive or director departure",
+    "dek": "FIRST TRUST MORTGAGE INCOME FUND  (FMY) disclosed an executive or director departure in a Form 8-K filed with the SEC on 2026-12-28.",
+    "category": "corporate-filings",
+    "companyName": "FIRST TRUST MORTGAGE INCOME FUND  (FMY)",
+    "publishedAt": "2026-12-29T11:43:37.625Z",
+    "byline": "Max I.",
+    "body": [
+      "FIRST TRUST MORTGAGE INCOME FUND  (FMY) filed a Form 8-K with the U.S. Securities and Exchange Commission disclosing an executive or director departure, according to the filing dated 2026-12-28.",
+      "The 8-K is the form the SEC requires public companies to use to announce major events that shareholders should know about on a current basis, rather than waiting for the next quarterly or annual report.",
+      "The filing is publicly available through the SEC's EDGAR system, which maintains disclosure records for all reporting companies."
+    ],
+    "sourceLabel": "SEC EDGAR — FIRST TRUST MORTGAGE INCOME FUND  (FMY) Form 8-K",
+    "sourceUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1319183&type=8-K",
+    "tags": [
+      "FIRST TRUST MORTGAGE INCOME FUND  (FMY)",
+      "8-K",
+      "material event"
+    ]
+  },
+  {
+    "slug": "baba-insider-sale-siying-yu-2026-12-29-06-06-51-b3bq5",
+    "title": "GC at Alibaba Group Holding Ltd Sells $70,767 in Stock",
+    "dek": "Siying Yu (GC) sold 6,772 shares of Alibaba Group Holding Ltd, valued at approximately $70,767.",
+    "category": "insider-trading",
+    "ticker": "BABA",
+    "companyName": "Alibaba Group Holding Ltd",
+    "publishedAt": "2026-12-29T11:32:37.625Z",
+    "byline": "Max I.",
+    "body": [
+      "Siying Yu, who serves as GC at Alibaba Group Holding Ltd (BABA), sold 6,772 shares of the company's stock, according to a disclosure filed with the U.S. Securities and Exchange Commission.",
+      "The transaction was executed at a price of $10.45 per share, for a total value of approximately $70,767.",
+      "Insider transactions of this kind are publicly disclosed through Form 4 filings with the SEC, which must generally be submitted within two business days of the trade date.",
+      "Insider sales are common and can occur for reasons unrelated to a company's outlook, including scheduled trading plans, diversification, or personal financial planning."
+    ],
+    "sourceLabel": "OpenInsider — BABA Form 4 disclosure data",
+    "sourceUrl": "http://openinsider.com/latest-insider-trading",
+    "tags": [
+      "BABA",
+      "Alibaba Group Holding Ltd",
+      "insider trading",
+      "Form 4"
+    ]
+  },
+  {
+    "slug": "first-trust-intermediate-duration-preferred-income-fund-fpf-8k-an-executive-or-director-departure-2026-12-28-dzpq0",
+    "title": "SEC Filing: First Trust Intermediate Duration Preferred & Income Fund  (FPF) Reports An executive or director departure",
+    "dek": "First Trust Intermediate Duration Preferred & Income Fund  (FPF) disclosed an executive or director departure in a Form 8-K filed with the SEC on 2026-12-28.",
+    "category": "corporate-filings",
+    "companyName": "First Trust Intermediate Duration Preferred & Income Fund  (FPF)",
+    "publishedAt": "2026-12-29T11:21:37.625Z",
+    "byline": "Max I.",
+    "body": [
+      "First Trust Intermediate Duration Preferred & Income Fund  (FPF) filed a Form 8-K with the U.S. Securities and Exchange Commission disclosing an executive or director departure, according to the filing dated 2026-12-28.",
+      "The 8-K is the form the SEC requires public companies to use to announce major events that shareholders should know about on a current basis, rather than waiting for the next quarterly or annual report.",
+      "The filing is publicly available through the SEC's EDGAR system, which maintains disclosure records for all reporting companies."
+    ],
+    "sourceLabel": "SEC EDGAR — First Trust Intermediate Duration Preferred & Income Fund  (FPF) Form 8-K",
+    "sourceUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1567569&type=8-K",
+    "tags": [
+      "First Trust Intermediate Duration Preferred & Income Fund  (FPF)",
+      "8-K",
+      "material event"
+    ]
+  },
+  {
+    "slug": "vfs-insider-sale-pham-nhat-vuong-2026-12-29-06-01-40-hpwpx",
+    "title": "Pham Nhat Vuong, Dir at Vinfast Auto Ltd., Sells Shares Worth Undisclosed Amount",
+    "dek": "Pham Nhat Vuong (Dir) sold 114,637,264 shares of Vinfast Auto Ltd..",
+    "category": "insider-trading",
+    "ticker": "VFS",
+    "companyName": "Vinfast Auto Ltd.",
+    "publishedAt": "2026-12-29T11:10:37.625Z",
+    "byline": "Max I.",
+    "body": [
+      "Vinfast Auto Ltd. (VFS) disclosed that Pham Nhat Vuong, who holds the position of Dir at the company, was involved in selling 114,637,264 shares, per a Form 4 filing with the SEC.",
+      "Under SEC rules, corporate insiders — officers, directors, and holders of more than 10% of a company's shares — are required to report changes in their ownership within two business days of the transaction via Form 4.",
+      "Company insiders are required to disclose changes in their stock ownership to the SEC on Form 4, typically within two business days of the trade.",
+      "Insider sales are common and can occur for reasons unrelated to a company's outlook, including scheduled trading plans, diversification, or personal financial planning."
+    ],
+    "sourceLabel": "OpenInsider — VFS Form 4 disclosure data",
+    "sourceUrl": "http://openinsider.com/latest-insider-trading",
+    "tags": [
+      "VFS",
+      "Vinfast Auto Ltd.",
+      "insider trading",
+      "Form 4"
+    ]
+  },
+  {
+    "slug": "kiora-pharmaceuticals-inc-kprx-kphmw-8k-an-executive-or-director-departure-2026-12-29-enl9u",
+    "title": "KIORA PHARMACEUTICALS INC  (KPRX, KPHMW) Files 8-K Regarding An executive or director departure",
+    "dek": "KIORA PHARMACEUTICALS INC  (KPRX, KPHMW) disclosed an executive or director departure in a Form 8-K filed with the SEC on 2026-12-29.",
+    "category": "corporate-filings",
+    "companyName": "KIORA PHARMACEUTICALS INC  (KPRX, KPHMW)",
+    "publishedAt": "2026-12-29T10:59:37.625Z",
+    "byline": "Max I.",
+    "body": [
+      "A Form 8-K filed by KIORA PHARMACEUTICALS INC  (KPRX, KPHMW) with the SEC on 2026-12-29 discloses an executive or director departure.",
+      "Public companies are required to file a Form 8-K with the SEC within four business days of a material corporate event, covering matters ranging from leadership changes to major agreements and financial results.",
+      "Investors can review the full filing directly through the SEC's EDGAR database for additional detail beyond what is summarized here."
+    ],
+    "sourceLabel": "SEC EDGAR — KIORA PHARMACEUTICALS INC  (KPRX, KPHMW) Form 8-K",
+    "sourceUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1372514&type=8-K",
+    "tags": [
+      "KIORA PHARMACEUTICALS INC  (KPRX, KPHMW)",
+      "8-K",
+      "material event"
+    ]
+  },
+  {
+    "slug": "vfs-insider-buy-pham-nhat-vuong-2026-12-29-06-01-40-dg7c7",
+    "title": "Pham Nhat Vuong, Dir at Vinfast Auto Ltd., Buys Shares Worth Undisclosed Amount",
+    "dek": "Pham Nhat Vuong (Dir) purchased 114,637,264 shares of Vinfast Auto Ltd..",
+    "category": "insider-trading",
+    "ticker": "VFS",
+    "companyName": "Vinfast Auto Ltd.",
+    "publishedAt": "2026-12-29T10:48:37.625Z",
+    "byline": "Max I.",
+    "body": [
+      "Vinfast Auto Ltd. (VFS) disclosed that Pham Nhat Vuong, who holds the position of Dir at the company, was involved in buying 114,637,264 shares, per a Form 4 filing with the SEC.",
+      "Under SEC rules, corporate insiders — officers, directors, and holders of more than 10% of a company's shares — are required to report changes in their ownership within two business days of the transaction via Form 4.",
+      "Company insiders are required to disclose changes in their stock ownership to the SEC on Form 4, typically within two business days of the trade.",
+      "Insider buying is sometimes viewed by investors as a signal of confidence in a company's prospects, though a single transaction does not necessarily indicate a broader trend."
+    ],
+    "sourceLabel": "OpenInsider — VFS Form 4 disclosure data",
+    "sourceUrl": "http://openinsider.com/latest-insider-trading",
+    "tags": [
+      "VFS",
+      "Vinfast Auto Ltd.",
+      "insider trading",
+      "Form 4"
+    ]
+  },
+  {
     "slug": "smithfield-foods-inc-sfd-8k-entry-into-a-material-definitive-agreeme-2026-12-28-eapdw",
     "title": "SEC Filing: SMITHFIELD FOODS INC  (SFD) Reports Entry into a material definitive agreement",
     "dek": "SMITHFIELD FOODS INC  (SFD) disclosed entry into a material definitive agreement in a Form 8-K filed with the SEC on 2026-12-28.",
